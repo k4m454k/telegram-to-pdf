@@ -1,4 +1,4 @@
-# telegram-to-pdf
+# Telegram to PDF
 
 `telegram-to-pdf` is a small Python tool that turns a Telegram JSON export into a clean, mobile-friendly PDF.
 
